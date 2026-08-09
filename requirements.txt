@@ -1,0 +1,15 @@
+# Core project dependencies
+networkx>=3.2          # graph modelling of the water distribution network
+numpy>=1.26            # numerical arrays for the hydraulic/transport simulation
+torch>=2.2             # GNN source-tracing model (PyTorch, pure-Python GCN layers)
+fastapi>=0.110         # REST API for the dashboard
+uvicorn[standard]>=0.29  # ASGI server
+pydantic>=2.6          # request/response validation
+
+# Reporting & figures
+matplotlib>=3.8        # figures for the DOCX report
+python-docx>=1.1       # Project_Report.docx generator
+
+# Optional: torch-geometric can be installed instead of using the built-in
+# pure-PyTorch GCN implementation in network/source_tracer.py
+# torch-geometric>=2.5
